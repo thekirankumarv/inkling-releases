@@ -103,7 +103,7 @@ Eleven different recordings of computer voices with American, British and Indian
 
 You need a Mac with **Apple silicon** (M1 or newer) and **macOS 26** or newer. Inkling understands **English** for now, and there's no Windows version yet.
 
-1. Download `Inkling-1.0.zip` from the [latest release](https://github.com/thekirankumarv/inkling-releases/releases/latest) and open it.
+1. Download the `Inkling` zip from the [latest release](https://github.com/thekirankumarv/inkling-releases/releases/latest) and open it.
 2. Drag **Inkling** into your **Applications** folder.
 3. Open **Terminal**, paste this line and press Return:
 
@@ -132,13 +132,13 @@ Downloads continue with the window closed and pick up where they stopped after a
 
 - Your voice and text are handled on your Mac and are never sent anywhere.
 - No account and no tracking.
-- Inkling uses the internet only to download the models you choose, from Hugging Face. After that it works offline.
+- Inkling uses the internet for two things: downloading the models you choose, from Hugging Face, and checking GitHub for a new version when it starts and every 6 hours. Dictation itself works offline.
 - History stays in a file only your user account can read. You can clear it or switch it off.
 
 ## Good to know
 
 - **Muting** depends on your speakers. Some monitors have no mute control, so other sound keeps playing there.
-- **Updating:** download the new version and replace the old one. Your settings, history and models stay.
+- **Updating:** from 1.1 on, Inkling updates itself while you're away from your Mac. You can switch that off in Settings, or choose **Check for Updates…** in the menu bar. On 1.0, download the new version once and replace the old one. Your settings, history and models stay.
 - **Uninstalling:** quit Inkling, delete it from Applications, then delete `~/Library/Application Support/Inkling` to remove the models and history.
 
 Found a problem or have an idea? [Open an issue](https://github.com/thekirankumarv/inkling-releases/issues).
